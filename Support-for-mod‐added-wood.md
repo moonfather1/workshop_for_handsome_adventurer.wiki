@@ -6,6 +6,8 @@ This was added in 1.14.
 
 The system somewhat relies on [Dynamic asset generator](https://modrinth.com/mod/dynamic_asset_generator) by lukebemish. The mod is an optional dependency because there is a backup sub-system for what DAG does and you can use workshop without it. It is still highly recommended, especially if you want to retexture blocks or change recipes.
 
+Another thing DAG is used for is automatic locating of textures. With DAG in your mod directory, everything just works. Without it, you'll get blocks with pink-and-black textures; then, you need to open the config file, write that (for example) path for *Aether*'s plank textures is `block/construction/%s_planks` and path for logs is `block/natural/stripped_%s_log`. You get those paths by manually looking inside this third mod's jar file. It should be clear that using Dynamic asset generator is better than the alternative, but, just saying, it's optional.
+
 As of version 1.14 of workshop, old systems for adding blocks in modded wood types (EveryCompat mod and my own addons) are unneeded.
 
 Temporarily, versions for 1.18.2 and 1.19.2 do not make use of DAG (see above); that will hopefully be fixed. Newer versions will keep using it.
