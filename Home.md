@@ -26,8 +26,8 @@ The two that don't have "special" in their name are normal forge config files. T
 
 ### common.toml
 Normal forge config. Same for all players.
-* You can (and should) set the mod to replace skip vanilla crafting table - you craft workshop's tables from 2x2 planks. Normal table is craftable from ours if necessary.
-* You can set the number of customization slots for tables. Default number of slots allows for half of all customizations. You can increase this to not have to choose customizations.
+* You can (and should) set the mod to replace vanilla crafting table recipe - you craft workshop's tables from 2x2 planks. Normal table is craftable from ours if necessary.
+* You can set the number of customization slots for tables. Default number of slots allows for half of all customizations. You can increase this if you don't like having to choose customizations.
 
 ### client.toml
 Normal forge config. Client settings - each player can set them differently.
