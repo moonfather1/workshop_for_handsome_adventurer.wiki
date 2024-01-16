@@ -2,6 +2,7 @@
 Yes, this mod offers support for many wood types that other mods will add. 
 This was added in 1.14.
 
+
 ### Requirements
 
 The system somewhat relies on [Dynamic asset generator](https://modrinth.com/mod/dynamic_asset_generator) by lukebemish. The mod is an optional dependency because there is a backup sub-system for what DAG does and you can use workshop without it. It is still highly recommended, especially if you want to retexture blocks or change recipes.
@@ -12,9 +13,11 @@ As of version 1.14 of workshop, old systems for adding blocks in modded wood typ
 
 Temporarily, versions for 1.18.2 and 1.19.2 do not make use of DAG (see above); that will hopefully be fixed. Newer versions will keep using it.
 
+
 ### What should work without issues
 
 Wood types that follow Mojang's naming structure (something_planks, something_slab, stripped_something_log) are supported without the need for touching config file. That includes BoP, Regions Unexplored and majority of small mods I tried.
+
 
 ### Issue: no log or a log that is called something else
 
@@ -25,6 +28,7 @@ Some wood types have no logs, like bamboo or IE's treated wood. Some have "stems
 Without an entry in this line, mod would not create tables/toolracks/etc. for bamboo, mushroomy stuff, IE's treated wood...
 
 Syntax is like shown above; entries are separated by a comma followed by arbitrary number of spaces; no quotes - quotes are there because it's a string value in json file.
+
 
 ### Issue: non-standard names
 
@@ -41,7 +45,8 @@ Here's a factory-default setting:
 
 Ignore cherry wood, we'll explain that later. In case of apple wood, we specified all three blocks this mod needs. In case of creosote-treated wood, we specified two mandatory parts and gave a dummy value for stripped logs. Now we need to put something that substitutes that log in a setting from previous paragraph.
 
-Syntax is several sets in format modId/planks/slab/log. Sets are separated again by a comma and a space or a few.
+Syntax is several sets in format modId:planks/slab/log. Sets are separated again by a comma and a space or a few.
+
 
 ### Issue: duplicates
 
@@ -69,15 +74,18 @@ There are a few more things in there but they aren't very important. And they ar
 #### About config files
 
 Normal forge config system is nice. Modder doesn't need to worry about where the file is or whether things are synchronized.
-Normal forge config system comes online after block registration is done. That's ok (modders shouldn't conditionally register stuff) but it means we have to manually write out stuff into config files because we need them much earlier.
+Normal forge config system comes online after block registration is done. That's ok (modders shouldn't conditionally register stuff) but it means we have to manually write out stuff into separate text files because we need them much earlier.
 
-That's why we have
+That's why we have two extra config files. Sorry.
+Also there is no server-to-client sync. Let's hope nobody can do anything too bad.
 
 #### Common config
 
+The file is called `workshop_for_handsome_adventurer-special-common.json`. It contains things of importance during block registration (what to skip, etc.).
+
 #### Client config
-sd
-sdfsdf sdfsdfsdf
+
+The file is called `workshop_for_handsome_adventurer-special-client.json`. It helps the mod resolve textures. There would be no issue if this differed between players.
 
 ### Afterword
 
