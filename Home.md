@@ -12,7 +12,8 @@ There are some things, however that need explanation, most importantly tags and 
 * **workshop_for_handsome_adventurer:allowed_on_potion_shelf** (located at `data/workshop_for_handsome_adventurer/tags/items/allowed_on_potion_shelf.json`)  This tells us what can go onto the potion shelf. For things that aren't potions, but are fluid bottles from other mods, you may want to add them to this tag. Honey bottles are used as an example in the tag (you can remove those from tag, they don't really fit the theme).
 * **dont_allow_onto_toolrack** (same path) Controls what can or can not go onto toolrack. In general, this mod can't tell for arbitrary item whether it's a tool or not. Sure, we can recognize pickaxes, swords, etc. but some random non-stackable item - we can't tell.
 * **dont_rotate_on_toolrack** (same path) Items in this tag are hung vertically on toolracks. Non-tool items that are not in this tag are rotated by 45 degrees on toolrack.
-* **label_components** (same path) Crafting ingredients for container labels (not yet implemented).
+* **larger_on_toolrack_125_percent** (same path) Items in this tag are a little larger on toolrack.
+* **larger_on_toolrack_150_percent** (same path) Items in this tag are a noticeably larger on toolrack.
 * **lanterns** (same path) Tells us what items are accepted by dual table to give it internal light. Try it, it will save you some room.
 * **supported_planks** (same path) Contains planks that can give us our crafting tables in 2x2 configuration. Absent planks give vanilla crafting table. This is used if an option to craft our tables directly is turned on.
 * **minecraft:bookshelf_books** (located at `data/minecraft/tags/items/bookshelf_books.json`)  Added by Mojang in 1.20, this controls what items can go into those chiseled bookshelves. Obviously this mod allows everything from this tag onto its bookshelves. As a rule, modders should add readable books into this tag and also `forge:books` (`c:books` from 1.21 onwards). Non readable books (enchantments, etc.) should only go into later tag.
@@ -34,10 +35,12 @@ Normal forge config. Client settings - each player can set them differently.
 * Set whether you want the crafting ingredient left in tables to be rendered on table tops.
 * Set whether you want detailed info about things in toolracks and bookshelves when hovering with jade/wthit/top.
 
-### special-common.json   (located in workshop subdirectory as of 1.21.1)
+### special-common.json
+*(located in workshop subdirectory as of 1.21.1)*
 Config for auto-support system for modded wood. Normal forge config isn't available during block registration and it's a good thing it isn't - it shouldn't be. Except we needed it so... Anyway, details are on the next page (link below).
 
-### special-client.json   (located in workshop subdirectory as of 1.21.1)
+### special-client.json
+*(located in workshop subdirectory as of 1.21.1)*
 Same as above.
 
 ## Support for various wood types
