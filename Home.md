@@ -43,10 +43,12 @@ Normal forge config. Client settings - each player can set them differently.
 
 ### special-common.json
 *(located in workshop subdirectory as of 1.21.1)*
+
 Config for auto-support system for modded wood. Normal forge config isn't available during block registration and it's a good thing it isn't - it shouldn't be. Except we needed it so... Anyway, details are on the next page (link below).
 
 ### special-client.json
 *(located in workshop subdirectory as of 1.21.1)*
+
 Same as above.
 
 ## Support for various wood types
