@@ -7,6 +7,9 @@ This won't be a comprehensive manual for the same reason that there is no in-gam
 There are some things, however that need explanation, most importantly tags and magical support for modded wood, so here we go:
 
 ## Item tags
+
+### Vanilla
+* **minecraft:bookshelf_books** (located at `data/minecraft/tags/items/bookshelf_books.json`)  Added by Mojang in 1.20, this controls what items can go into those chiseled bookshelves. Obviously this mod allows everything from this tag onto its bookshelves. As a rule, modders should add readable books into this tag and also `forge:books` (`c:books` from 1.21 onwards). Non readable books (enchantments, etc.) should only go into later tag.
 ### Forge specific
 * **forge:books**  (located at `data/forge/tags/items/books.json`) Workshop uses this tag to tell what can go onto the bookshelf. If a modder forgot to add their manual to this tag, you need to add it. This isn't Workshop's tag, it existed long before it and is used for other things.
 * **forge:workbench** (same path) Used for crafting recipes that use crafting tables as ingredient. You need not add anything to this one. But if you are making a recipe that uses a crafting table, use this tag instead of a crafting table item.
@@ -21,8 +24,6 @@ There are some things, however that need explanation, most importantly tags and 
 * **larger_on_toolrack_150_percent** (same path) Items in this tag are a noticeably larger on toolrack.
 * **lanterns** (same path) Tells us what items are accepted by dual table to give it internal light. Try it, it will save you some room.
 * **supported_planks** (same path) Contains planks that can give us our crafting tables in 2x2 configuration. Absent planks give vanilla crafting table. This is used if an option to craft our tables directly is turned on.
-* **minecraft:bookshelf_books** (located at `data/minecraft/tags/items/bookshelf_books.json`)  Added by Mojang in 1.20, this controls what items can go into those chiseled bookshelves. Obviously this mod allows everything from this tag onto its bookshelves. As a rule, modders should add readable books into this tag and also `forge:books` (`c:books` from 1.21 onwards). Non readable books (enchantments, etc.) should only go into later tag.
-
 
 ## Configuration
 
